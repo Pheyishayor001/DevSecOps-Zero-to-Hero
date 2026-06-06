@@ -1,1 +1,1 @@
-secret=secret_secret
+secret=secret_secrets
