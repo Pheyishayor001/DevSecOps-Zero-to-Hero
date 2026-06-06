@@ -1,1 +1,2 @@
-pass=jdjhekhjdj***
+secret=jdjhekhjdj***sd
+api-key=somerandomkey
